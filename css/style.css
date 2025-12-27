@@ -1,0 +1,25 @@
+footer {
+    a {
+        color: rgb(0, 0, 0);
+        text-decoration: none;
+    }
+
+    ul {
+        list-style: none;
+    }
+}
+
+#form {
+    -webkit-box-shadow: 0px 2px 8px 0px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 0px 2px 8px 0px rgba(34, 60, 80, 0.2);
+    box-shadow: 0px 2px 8px 0px rgba(34, 60, 80, 0.2);
+}
+
+
+#form-contacts input, #form-contacts textarea{
+    width: 266px;
+    background-color: #ffffff10;
+    border: none;
+    border-bottom: 1px solid rgb(255, 255, 255);
+}
+
